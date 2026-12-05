@@ -80,7 +80,7 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 
 | Project | Pull request | Merged |
 |---|---|---|
-| [**unsloth**](https://github.com/unslothai/unsloth) ★ 80.8k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
+| [**unsloth**](https://github.com/unslothai/unsloth) ★ 81k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
 | [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.2k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse a base URL that ends in an empty query or fragment](https://github.com/Abloatai/ablo/pull/26) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse claim timings that cannot hold a lease](https://github.com/Abloatai/ablo/pull/25) | Nov 2026 |
