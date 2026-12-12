@@ -80,8 +80,8 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 
 | Project | Pull request | Merged |
 |---|---|---|
-| [**unsloth**](https://github.com/unslothai/unsloth) ★ 83.2k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
-| [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.3k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
+| [**unsloth**](https://github.com/unslothai/unsloth) ★ 83.4k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
+| [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.4k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse a base URL that ends in an empty query or fragment](https://github.com/Abloatai/ablo/pull/26) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse claim timings that cannot hold a lease](https://github.com/Abloatai/ablo/pull/25) | Nov 2026 |
 | [**plane-mcp-server**](https://github.com/makeplane/plane-mcp-server) ★ 381 | [Fix project template descriptions being dropped](https://github.com/makeplane/plane-mcp-server/pull/264) | Nov 2026 |
@@ -91,9 +91,9 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 | [**elevenlabs-python**](https://github.com/elevenlabs/elevenlabs-python) ★ 3.2k | [Report conversation disconnection details](https://github.com/elevenlabs/elevenlabs-python/pull/907) | Oct 2026 |
 | [**haystack**](https://github.com/deepset-ai/haystack) ★ 27.2k | [Preserve PowerPoint field text when extracting links](https://github.com/deepset-ai/haystack/pull/13377) | Oct 2026 |
 | [**posthog-js**](https://github.com/PostHog/posthog-js) ★ 727 | [Support Kotlin Gradle files in the Expo plugin](https://github.com/PostHog/posthog-js/pull/5283) | Oct 2026 |
-| [**cmux**](https://github.com/manaflow-ai/cmux) ★ 29.1k | [Stop queued Python stream reads cleanly after close](https://github.com/manaflow-ai/cmux/pull/21351) | Oct 2026 |
+| [**cmux**](https://github.com/manaflow-ai/cmux) ★ 29.2k | [Stop queued Python stream reads cleanly after close](https://github.com/manaflow-ai/cmux/pull/21351) | Oct 2026 |
 | [**retell-client-js-sdk**](https://github.com/RetellAI/retell-client-js-sdk) ★ 22 | [Prevent call takeover after the monitor disconnects](https://github.com/RetellAI/retell-client-js-sdk/pull/35) | Oct 2026 |
-| [**composio**](https://github.com/ComposioHQ/composio) ★ 31.5k | [Fix Pydantic field aliases in Python tool execution](https://github.com/ComposioHQ/composio/pull/4907) | Oct 2026 |
+| [**composio**](https://github.com/ComposioHQ/composio) ★ 31.6k | [Fix Pydantic field aliases in Python tool execution](https://github.com/ComposioHQ/composio/pull/4907) | Oct 2026 |
 | [**baml**](https://github.com/BoundaryML/baml) ★ 9.7k | [Teach initialize_runtime to handle trailing slashes](https://github.com/BoundaryML/baml/pull/5223) | Oct 2026 |
 | [**cli**](https://github.com/fosrl/cli) ★ 75 | [Select ARMv6 binary on armv6l](https://github.com/fosrl/cli/pull/158) | Oct 2026 |
 | [**txtai**](https://github.com/neuml/txtai) ★ 13.8k | [Preserve ordered-list start values in HTMLToMarkdown](https://github.com/neuml/txtai/pull/1356) | Oct 2026 |
