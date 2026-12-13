@@ -80,7 +80,7 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 
 | Project | Pull request | Merged |
 |---|---|---|
-| [**unsloth**](https://github.com/unslothai/unsloth) ★ 83.6k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
+| [**unsloth**](https://github.com/unslothai/unsloth) ★ 83.8k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
 | [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.4k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse a base URL that ends in an empty query or fragment](https://github.com/Abloatai/ablo/pull/26) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse claim timings that cannot hold a lease](https://github.com/Abloatai/ablo/pull/25) | Nov 2026 |
@@ -95,7 +95,7 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 | [**retell-client-js-sdk**](https://github.com/RetellAI/retell-client-js-sdk) ★ 22 | [Prevent call takeover after the monitor disconnects](https://github.com/RetellAI/retell-client-js-sdk/pull/35) | Oct 2026 |
 | [**composio**](https://github.com/ComposioHQ/composio) ★ 31.6k | [Fix Pydantic field aliases in Python tool execution](https://github.com/ComposioHQ/composio/pull/4907) | Oct 2026 |
 | [**baml**](https://github.com/BoundaryML/baml) ★ 9.7k | [Teach initialize_runtime to handle trailing slashes](https://github.com/BoundaryML/baml/pull/5223) | Oct 2026 |
-| [**cli**](https://github.com/fosrl/cli) ★ 76 | [Select ARMv6 binary on armv6l](https://github.com/fosrl/cli/pull/158) | Oct 2026 |
+| [**cli**](https://github.com/fosrl/cli) ★ 77 | [Select ARMv6 binary on armv6l](https://github.com/fosrl/cli/pull/158) | Oct 2026 |
 | [**txtai**](https://github.com/neuml/txtai) ★ 13.8k | [Preserve ordered-list start values in HTMLToMarkdown](https://github.com/neuml/txtai/pull/1356) | Oct 2026 |
 | [**sentence-transformers**](https://github.com/huggingface/sentence-transformers) ★ 19.4k | [Rescore with the CrossEncoder when only min_score is set in mine_hard_negatives](https://github.com/huggingface/sentence-transformers/pull/4073) | Oct 2026 |
 | [**txtai**](https://github.com/neuml/txtai) ★ 13.8k | [Skip NULL aggregate values from shards with no matching rows](https://github.com/neuml/txtai/pull/1331) | Oct 2026 |
