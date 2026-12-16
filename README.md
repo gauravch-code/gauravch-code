@@ -76,12 +76,13 @@ Every project has a live, in-browser demo. No sign-up and no API key needed.
 I find real bugs in AI tools, reproduce them, and ship the fix with a regression test.
 
 <!-- oss:start -->
-**21 merged PRs across 18 projects.** _Rebuilt daily from the GitHub API ([how](.github/workflows/update-readme.yml))._
+**22 merged PRs across 19 projects.** _Rebuilt daily from the GitHub API ([how](.github/workflows/update-readme.yml))._
 
 | Project | Pull request | Merged |
 |---|---|---|
-| [**unsloth**](https://github.com/unslothai/unsloth) ★ 84.1k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
-| [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.4k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
+| [**totemcli**](https://github.com/brandontautuan/totemcli) ★ 6 | [Fall back when Claude Code reports a usage or rate limit](https://github.com/brandontautuan/totemcli/pull/7) | Dec 2026 |
+| [**unsloth**](https://github.com/unslothai/unsloth) ★ 84.2k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
+| [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.5k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse a base URL that ends in an empty query or fragment](https://github.com/Abloatai/ablo/pull/26) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse claim timings that cannot hold a lease](https://github.com/Abloatai/ablo/pull/25) | Nov 2026 |
 | [**plane-mcp-server**](https://github.com/makeplane/plane-mcp-server) ★ 382 | [Fix project template descriptions being dropped](https://github.com/makeplane/plane-mcp-server/pull/264) | Nov 2026 |
