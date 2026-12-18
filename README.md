@@ -81,11 +81,11 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 | Project | Pull request | Merged |
 |---|---|---|
 | [**totemcli**](https://github.com/brandontautuan/totemcli) ★ 8 | [Fall back when Claude Code reports a usage or rate limit](https://github.com/brandontautuan/totemcli/pull/7) | Dec 2026 |
-| [**unsloth**](https://github.com/unslothai/unsloth) ★ 84.4k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
+| [**unsloth**](https://github.com/unslothai/unsloth) ★ 84.6k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
 | [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.5k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse a base URL that ends in an empty query or fragment](https://github.com/Abloatai/ablo/pull/26) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse claim timings that cannot hold a lease](https://github.com/Abloatai/ablo/pull/25) | Nov 2026 |
-| [**plane-mcp-server**](https://github.com/makeplane/plane-mcp-server) ★ 383 | [Fix project template descriptions being dropped](https://github.com/makeplane/plane-mcp-server/pull/264) | Nov 2026 |
+| [**plane-mcp-server**](https://github.com/makeplane/plane-mcp-server) ★ 382 | [Fix project template descriptions being dropped](https://github.com/makeplane/plane-mcp-server/pull/264) | Nov 2026 |
 | [**sdk-typescript**](https://github.com/restatedev/sdk-typescript) ★ 129 | [Validate ctx.run retry attempt limits before execution](https://github.com/restatedev/sdk-typescript/pull/808) | Oct 2026 |
 | [**crawlee-python**](https://github.com/apify/crawlee-python) ★ 9.7k | [Never reuse a retired session](https://github.com/apify/crawlee-python/pull/2348) | Oct 2026 |
 | [**openclaw-plugin**](https://github.com/agentmail-to/openclaw-plugin) ★ 3 | [Fix HTML extraction with newer OpenClaw SDK exports](https://github.com/agentmail-to/openclaw-plugin/pull/21) | Oct 2026 |
