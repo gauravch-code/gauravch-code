@@ -81,11 +81,11 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 | Project | Pull request | Merged |
 |---|---|---|
 | [**totemcli**](https://github.com/brandontautuan/totemcli) ★ 8 | [Fall back when Claude Code reports a usage or rate limit](https://github.com/brandontautuan/totemcli/pull/7) | Dec 2026 |
-| [**unsloth**](https://github.com/unslothai/unsloth) ★ 84.7k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
+| [**unsloth**](https://github.com/unslothai/unsloth) ★ 84.9k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
 | [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.6k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse a base URL that ends in an empty query or fragment](https://github.com/Abloatai/ablo/pull/26) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse claim timings that cannot hold a lease](https://github.com/Abloatai/ablo/pull/25) | Nov 2026 |
-| [**plane-mcp-server**](https://github.com/makeplane/plane-mcp-server) ★ 383 | [Fix project template descriptions being dropped](https://github.com/makeplane/plane-mcp-server/pull/264) | Nov 2026 |
+| [**plane-mcp-server**](https://github.com/makeplane/plane-mcp-server) ★ 385 | [Fix project template descriptions being dropped](https://github.com/makeplane/plane-mcp-server/pull/264) | Nov 2026 |
 | [**sdk-typescript**](https://github.com/restatedev/sdk-typescript) ★ 130 | [Validate ctx.run retry attempt limits before execution](https://github.com/restatedev/sdk-typescript/pull/808) | Oct 2026 |
 | [**crawlee-python**](https://github.com/apify/crawlee-python) ★ 9.7k | [Never reuse a retired session](https://github.com/apify/crawlee-python/pull/2348) | Oct 2026 |
 | [**openclaw-plugin**](https://github.com/agentmail-to/openclaw-plugin) ★ 3 | [Fix HTML extraction with newer OpenClaw SDK exports](https://github.com/agentmail-to/openclaw-plugin/pull/21) | Oct 2026 |
@@ -96,12 +96,12 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 | [**retell-client-js-sdk**](https://github.com/RetellAI/retell-client-js-sdk) ★ 22 | [Prevent call takeover after the monitor disconnects](https://github.com/RetellAI/retell-client-js-sdk/pull/35) | Oct 2026 |
 | [**composio**](https://github.com/ComposioHQ/composio) ★ 31.7k | [Fix Pydantic field aliases in Python tool execution](https://github.com/ComposioHQ/composio/pull/4907) | Oct 2026 |
 | [**baml**](https://github.com/BoundaryML/baml) ★ 9.7k | [Teach initialize_runtime to handle trailing slashes](https://github.com/BoundaryML/baml/pull/5223) | Oct 2026 |
-| [**cli**](https://github.com/fosrl/cli) ★ 78 | [Select ARMv6 binary on armv6l](https://github.com/fosrl/cli/pull/158) | Oct 2026 |
+| [**cli**](https://github.com/fosrl/cli) ★ 79 | [Select ARMv6 binary on armv6l](https://github.com/fosrl/cli/pull/158) | Oct 2026 |
 | [**txtai**](https://github.com/neuml/txtai) ★ 13.9k | [Preserve ordered-list start values in HTMLToMarkdown](https://github.com/neuml/txtai/pull/1356) | Oct 2026 |
 | [**sentence-transformers**](https://github.com/huggingface/sentence-transformers) ★ 19.4k | [Rescore with the CrossEncoder when only min_score is set in mine_hard_negatives](https://github.com/huggingface/sentence-transformers/pull/4073) | Oct 2026 |
 | [**txtai**](https://github.com/neuml/txtai) ★ 13.9k | [Skip NULL aggregate values from shards with no matching rows](https://github.com/neuml/txtai/pull/1331) | Oct 2026 |
 | [**haystack**](https://github.com/deepset-ai/haystack) ★ 27.3k | [Treat None meta values as missing in MetaFieldRanker](https://github.com/deepset-ai/haystack/pull/12863) | Sep 2026 |
-| [**opensre**](https://github.com/Tracer-Cloud/opensre) ★ 18.4k | [Improve RCA prompt for evidence-grounded diagnosis](https://github.com/Tracer-Cloud/opensre/pull/716) | Apr 2026 |
+| [**opensre**](https://github.com/Tracer-Cloud/opensre) ★ 18.5k | [Improve RCA prompt for evidence-grounded diagnosis](https://github.com/Tracer-Cloud/opensre/pull/716) | Apr 2026 |
 <!-- oss:end -->
 
 ---
