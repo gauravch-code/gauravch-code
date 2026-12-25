@@ -82,7 +82,7 @@ I find real bugs in AI tools, reproduce them, and ship the fix with a regression
 |---|---|---|
 | [**EverOS**](https://github.com/EverMind-AI/EverOS) ★ 14.2k | [Refuse a malformed uri instead of failing with a 500](https://github.com/EverMind-AI/EverOS/pull/805) | Dec 2026 |
 | [**totemcli**](https://github.com/brandontautuan/totemcli) ★ 8 | [Fall back when Claude Code reports a usage or rate limit](https://github.com/brandontautuan/totemcli/pull/7) | Dec 2026 |
-| [**unsloth**](https://github.com/unslothai/unsloth) ★ 85.1k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
+| [**unsloth**](https://github.com/unslothai/unsloth) ★ 85.2k | [Let remote users link server source folders](https://github.com/unslothai/unsloth/pull/14292) | Nov 2026 |
 | [**bifrost**](https://github.com/maximhq/bifrost) ★ 10.7k | [: preserve cache-write TTL usage in Bedrock Invoke responses](https://github.com/maximhq/bifrost/pull/9205) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse a base URL that ends in an empty query or fragment](https://github.com/Abloatai/ablo/pull/26) | Nov 2026 |
 | [**ablo**](https://github.com/Abloatai/ablo) ★ 39 | [Refuse claim timings that cannot hold a lease](https://github.com/Abloatai/ablo/pull/25) | Nov 2026 |
